@@ -391,3 +391,81 @@
     gap: 10px;
   }
 }
+
+/* =========================================================================
+   LIGHT THEME OVERRIDES FOR PUBLIC FOOTER
+   ========================================================================= */
+:global([data-theme="light"]) .footer {
+  background: #f8fafc;
+  color: #334155;
+  border-top: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .statusTicker {
+  background: #f1f5f9;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .statusText {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .statusText strong {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .securityTag {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+:global([data-theme="light"]) .brandTagline {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .subscribeForm {
+  background: #ffffff;
+  border-color: #cbd5e1;
+}
+
+:global([data-theme="light"]) .subscribeInput {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .subscribeInput::placeholder {
+  color: #94a3b8;
+}
+
+:global([data-theme="light"]) .colTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .navLinks a {
+  color: #64748b;
+}
+
+:global([data-theme="light"]) .navLinks a:hover {
+  color: #2563eb;
+}
+
+:global([data-theme="light"]) .contactItem {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .bottomBar {
+  background: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .copyright {
+  color: #64748b;
+}
+
+:global([data-theme="light"]) .legalLinks a {
+  color: #64748b;
+}
+
+:global([data-theme="light"]) .legalLinks a:hover {
+  color: #0f172a;
+}

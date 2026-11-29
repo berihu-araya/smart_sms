@@ -14,13 +14,17 @@ import {
   HiChatBubbleBottomCenterText,
   HiSparkles,
   HiArrowRight,
+  HiSun,
+  HiMoon,
 } from "react-icons/hi2";
+import { useTheme } from "@/context/ThemeContext";
 import styles from "./PublicHeader.module.css";
 
 export default function PublicHeader() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
+  const { theme, toggleTheme } = useTheme();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -154,6 +158,15 @@ export default function PublicHeader() {
 
           {/* Mobile Action Buttons */}
           <div className={styles.mobileActionGroup}>
+            <button
+              type="button"
+              className={styles.mobileThemeToggleBtn}
+              onClick={toggleTheme}
+              aria-label={theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"}
+            >
+              {theme === "dark" ? <HiSun className={styles.sunIcon} /> : <HiMoon className={styles.moonIcon} />}
+              <span>{theme === "dark" ? "Light Mode (White BG)" : "Dark Mode (Obsidian)"}</span>
+            </button>
             <Link
               href="/login"
               className={styles.mobileLoginBtn}
@@ -173,6 +186,26 @@ export default function PublicHeader() {
 
         {/* Right: Auth Action & Demo Button */}
         <div className={styles.rightGroup}>
+          {/* Theme Toggle Button */}
+          <button
+            type="button"
+            className={styles.themeToggleBtn}
+            onClick={toggleTheme}
+            aria-label={theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"}
+            title={theme === "dark" ? "Switch to Light Mode (White Background)" : "Switch to Dark Mode (Obsidian Dark)"}
+          >
+            <div className={styles.themeIconWrapper}>
+              {theme === "dark" ? (
+                <HiSun className={styles.sunIcon} />
+              ) : (
+                <HiMoon className={styles.moonIcon} />
+              )}
+            </div>
+            <span className={styles.themeText}>
+              {theme === "dark" ? "Light" : "Dark"}
+            </span>
+          </button>
+
           <Link href="/contact" className={styles.demoBtn}>
             <HiSparkles className={styles.demoIcon} />
             <span>Book Demo</span>

@@ -240,6 +240,79 @@
   gap: 12px;
 }
 
+.themeToggleBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f1f5f9;
+  padding: 8px 14px;
+  border-radius: 9999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.themeToggleBtn:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(245, 158, 11, 0.5);
+  color: #fbbf24;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.25);
+}
+
+.themeIconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.themeToggleBtn:hover .themeIconWrapper {
+  transform: rotate(20deg) scale(1.15);
+}
+
+.sunIcon {
+  color: #f59e0b;
+}
+
+.moonIcon {
+  color: #6366f1;
+}
+
+.themeText {
+  letter-spacing: 0.3px;
+  text-transform: capitalize;
+}
+
+.mobileThemeToggleBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f8fafc;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 4px;
+  transition: all 0.2s ease;
+}
+
+.mobileThemeToggleBtn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(245, 158, 11, 0.5);
+  color: #fbbf24;
+}
+
 .demoBtn {
   display: inline-flex;
   align-items: center;
@@ -391,5 +464,118 @@
     border-radius: 10px;
     font-weight: 650;
     text-decoration: none;
+  }
+}
+
+/* =========================================================================
+   LIGHT MODE OVERRIDES FOR PUBLIC HEADER
+   ========================================================================= */
+:global([data-theme="light"]) .publicHeader {
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom-color: #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+:global([data-theme="light"]) .scrolled {
+  background: rgba(255, 255, 255, 0.98);
+  border-bottom-color: #cbd5e1;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.09);
+}
+
+:global([data-theme="light"]) .schoolName {
+  color: #b45309;
+}
+
+:global([data-theme="light"]) .schoolSub {
+  color: #64748b;
+}
+
+:global([data-theme="light"]) .navLink,
+:global([data-theme="light"]) .dropbtn {
+  color: #334155;
+}
+
+:global([data-theme="light"]) .navLink:hover,
+:global([data-theme="light"]) .dropbtn:hover {
+  color: #0f172a;
+  background: #f1f5f9;
+}
+
+:global([data-theme="light"]) .activeLink {
+  color: #b45309 !important;
+  background: #fef3c7 !important;
+}
+
+:global([data-theme="light"]) .dropdownContent {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.14);
+}
+
+:global([data-theme="light"]) .appCard {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .appCard:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+:global([data-theme="light"]) .appCard h4 {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .appCard p {
+  color: #64748b;
+}
+
+:global([data-theme="light"]) .themeToggleBtn {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #1e293b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+:global([data-theme="light"]) .themeToggleBtn:hover {
+  background: #e2e8f0;
+  border-color: #6366f1;
+  color: #4338ca;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.2);
+}
+
+:global([data-theme="light"]) .demoBtn {
+  color: #1e293b;
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+:global([data-theme="light"]) .demoBtn:hover {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  color: #b45309;
+}
+
+:global([data-theme="light"]) .mobileToggleBtn {
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .mobileThemeToggleBtn {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #1e293b;
+}
+
+@media (max-width: 960px) {
+  :global([data-theme="light"]) .nav {
+    background: rgba(255, 255, 255, 0.98);
+    border-bottom-color: #e2e8f0;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  }
+
+  :global([data-theme="light"]) .dropdownContent {
+    background: #f8fafc;
+    border-color: #e2e8f0;
   }
 }

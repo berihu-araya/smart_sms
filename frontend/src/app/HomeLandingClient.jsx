@@ -905,9 +905,8 @@ export default function HomeLandingClient() {
                 <button
                   key={item.id}
                   type="button"
-                  className={`${styles.scenarioBtn} ${
-                    selectedSms.id === item.id ? styles.scenarioActive : ""
-                  }`}
+                  className={`${styles.scenarioBtn} ${selectedSms.id === item.id ? styles.scenarioActive : ""
+                    }`}
                   onClick={() => setSelectedSms(item)}
                 >
                   <div className={styles.scenarioIconWrap}>{item.icon}</div>
@@ -1222,9 +1221,8 @@ export default function HomeLandingClient() {
               <button
                 key={item.id}
                 type="button"
-                className={`${styles.roleTabBtn} ${
-                  activeRole.id === item.id ? styles.roleTabActive : ""
-                }`}
+                className={`${styles.roleTabBtn} ${activeRole.id === item.id ? styles.roleTabActive : ""
+                  }`}
                 onClick={() => setActiveRole(item)}
               >
                 <span>{item.role}</span>
@@ -1302,18 +1300,16 @@ export default function HomeLandingClient() {
             <div className={styles.testimonialsViewSwitcher}>
               <button
                 type="button"
-                className={`${styles.viewSwitchBtn} ${
-                  testimonialView === "marquee" ? styles.viewSwitchBtnActive : ""
-                }`}
+                className={`${styles.viewSwitchBtn} ${testimonialView === "marquee" ? styles.viewSwitchBtnActive : ""
+                  }`}
                 onClick={() => setTestimonialView("marquee")}
               >
                 ✦ Animated Marquee Slider
               </button>
               <button
                 type="button"
-                className={`${styles.viewSwitchBtn} ${
-                  testimonialView === "grid" ? styles.viewSwitchBtnActive : ""
-                }`}
+                className={`${styles.viewSwitchBtn} ${testimonialView === "grid" ? styles.viewSwitchBtnActive : ""
+                  }`}
                 onClick={() => setTestimonialView("grid")}
               >
                 ◫ Full Directory Grid
@@ -1339,9 +1335,8 @@ export default function HomeLandingClient() {
                     return (
                       <div
                         key={`${t.id}-set-${setIdx}`}
-                        className={`${styles.marqueeCard} ${
-                          isActive ? styles.marqueeCardActive : ""
-                        }`}
+                        className={`${styles.marqueeCard} ${isActive ? styles.marqueeCardActive : ""
+                          }`}
                         onClick={() => scrollToMarqueeIndex(idx)}
                       >
                         <div className={styles.ratingRow}>
@@ -1399,9 +1394,8 @@ export default function HomeLandingClient() {
                       <button
                         key={t.id}
                         type="button"
-                        className={`${styles.marqueeDotBtn} ${
-                          activeMarqueeIndex === idx ? styles.marqueeDotBtnActive : ""
-                        }`}
+                        className={`${styles.marqueeDotBtn} ${activeMarqueeIndex === idx ? styles.marqueeDotBtnActive : ""
+                          }`}
                         onClick={() => scrollToMarqueeIndex(idx)}
                         aria-label={`Jump to review ${idx + 1}: ${t.name}`}
                         title={`${t.name} (${t.role})`}
@@ -1432,9 +1426,8 @@ export default function HomeLandingClient() {
                   {/* Auto-Gliding Status / Pause Toggle */}
                   <button
                     type="button"
-                    className={`${styles.marqueePlayPauseBtn} ${
-                      isMarqueeAutoPlaying ? styles.playActive : ""
-                    }`}
+                    className={`${styles.marqueePlayPauseBtn} ${isMarqueeAutoPlaying ? styles.playActive : ""
+                      }`}
                     onClick={() => setIsMarqueeAutoPlaying(!isMarqueeAutoPlaying)}
                     title={isMarqueeAutoPlaying ? "Click to Pause Auto-Gliding" : "Click to Resume Auto-Gliding"}
                   >

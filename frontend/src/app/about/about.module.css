@@ -522,3 +522,94 @@
     justify-content: center;
   }
 }
+
+/* =========================================================================
+   LIGHT THEME OVERRIDES FOR ABOUT PAGE
+   ========================================================================= */
+:global([data-theme="light"]) .aboutPage {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .aboutHero {
+  background: radial-gradient(circle at 50% 10%, rgba(37, 99, 235, 0.08) 0%, transparent 60%), #ffffff;
+  border-bottom-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .heroTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .heroDesc {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .missionSection,
+:global([data-theme="light"]) .archSection {
+  background: #f8fafc;
+  border-bottom-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .valuesSection,
+:global([data-theme="light"]) .timelineSection {
+  background: #ffffff;
+  border-bottom-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .missionCard,
+:global([data-theme="light"]) .valueCard,
+:global([data-theme="light"]) .timelineCard,
+:global([data-theme="light"]) .archCard {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+:global([data-theme="light"]) .missionCard:hover,
+:global([data-theme="light"]) .valueCard:hover,
+:global([data-theme="light"]) .timelineCard:hover,
+:global([data-theme="light"]) .archCard:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+:global([data-theme="light"]) .cardTitle,
+:global([data-theme="light"]) .valueTitle,
+:global([data-theme="light"]) .timelineTitle,
+:global([data-theme="light"]) .archTitle,
+:global([data-theme="light"]) .sectionTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .cardDesc,
+:global([data-theme="light"]) .valueDesc,
+:global([data-theme="light"]) .timelineDesc,
+:global([data-theme="light"]) .archDesc,
+:global([data-theme="light"]) .sectionSubtitle {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .ctaSection {
+  background: #f1f5f9;
+  border-bottom-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .ctaCard {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  border-color: #e2e8f0;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+:global([data-theme="light"]) .ctaTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .ctaDesc {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .ctaSecondary {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}

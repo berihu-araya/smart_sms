@@ -594,3 +594,125 @@
     justify-content: center;
   }
 }
+
+/* =========================================================================
+   LIGHT THEME OVERRIDES FOR FEATURES PAGE
+   ========================================================================= */
+:global([data-theme="light"]) .featuresPage {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .featuresHero {
+  background: radial-gradient(circle at 50% 10%, rgba(37, 99, 235, 0.08) 0%, transparent 60%), #ffffff;
+  border-bottom-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .heroTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .heroDesc {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .filterTabs {
+  background: #f1f5f9;
+  border-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .filterBtn {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .activeFilter {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+:global([data-theme="light"]) .featureModuleBlock {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+:global([data-theme="light"]) .moduleTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .moduleLead {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .detailCard {
+  background: #ffffff;
+  border-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .detailTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .detailDesc {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .previewCard {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+:global([data-theme="light"]) .previewCardHeader {
+  background: #f8fafc;
+  border-bottom-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .matrixSection {
+  background: #ffffff;
+  border-bottom-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .compTable {
+  border-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .compTable th {
+  background: #f1f5f9;
+  color: #0f172a;
+  border-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .compTable td {
+  border-color: #e2e8f0;
+  color: #334155;
+}
+
+:global([data-theme="light"]) .compTable tr:hover td {
+  background: #f8fafc;
+}
+
+:global([data-theme="light"]) .ctaSection {
+  background: #f8fafc;
+  border-bottom-color: #e2e8f0;
+}
+
+:global([data-theme="light"]) .ctaCard {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  border-color: #e2e8f0;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+:global([data-theme="light"]) .ctaTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .ctaDesc {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .ctaSecondary {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
