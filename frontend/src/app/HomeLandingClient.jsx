@@ -333,11 +333,23 @@ const FAQS = [
   },
 ];
 
-function CountUpNumber({ target, startFrom = 0, decimals = 0, prefix = "", suffix = "", isVisible, duration = 2000 }) {
+function CountUpNumber({
+  target,
+  startFrom = 0,
+  decimals = 0,
+  prefix = "",
+  suffix = "",
+  isVisible,
+  duration = 1800,
+  replayKey = 0,
+}) {
   const [count, setCount] = useState(startFrom);
 
   useEffect(() => {
-    if (!isVisible) return;
+    if (!isVisible) {
+      setCount(startFrom);
+      return;
+    }
 
     // Respect reduced motion accessibility preferences
     if (typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -353,8 +365,8 @@ function CountUpNumber({ target, startFrom = 0, decimals = 0, prefix = "", suffi
       const elapsed = now - startTime;
       const progress = Math.min(elapsed / duration, 1);
 
-      // Smooth easeOutExpo deceleration curve
-      const ease = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
+      // Smooth easeOutCubic curve for clearly visible, satisfying counting
+      const ease = 1 - Math.pow(1 - progress, 3);
       const current = startFrom + ease * (target - startFrom);
       setCount(current);
 
@@ -367,9 +379,9 @@ function CountUpNumber({ target, startFrom = 0, decimals = 0, prefix = "", suffi
 
     frameId = requestAnimationFrame(animate);
     return () => cancelAnimationFrame(frameId);
-  }, [isVisible, target, startFrom, duration]);
+  }, [isVisible, target, startFrom, duration, replayKey]);
 
-  const display = decimals > 0 ? count.toFixed(decimals) : Math.floor(count).toLocaleString();
+  const display = decimals > 0 ? count.toFixed(decimals) : Math.round(count).toLocaleString();
 
   return (
     <>
@@ -387,24 +399,47 @@ export default function HomeLandingClient() {
   const [openFaq, setOpenFaq] = useState(null);
   const [currentTime, setCurrentTime] = useState("");
 
-  // Scroll observer for live stats count-up animation
+  // Scroll observer & trigger for live stats count-up animation
   const statsBannerRef = useRef(null);
   const [statsVisible, setStatsVisible] = useState(false);
+  const [statsReplayKey, setStatsReplayKey] = useState(0);
 
   useEffect(() => {
-    if (!statsBannerRef.current) return;
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setStatsVisible(true);
-          observer.disconnect(); // Trigger once when scrolled into view
-        }
-      },
-      { threshold: 0.2 }
-    );
+    const handleScrollCheck = () => {
+      if (!statsBannerRef.current) return;
+      const rect = statsBannerRef.current.getBoundingClientRect();
+      // Element is visible in viewport window
+      const inView = rect.top < window.innerHeight * 0.92 && rect.bottom > window.innerHeight * 0.08;
+      setStatsVisible((prev) => {
+        if (inView && !prev) return true;
+        if (!inView && prev) return false;
+        return prev;
+      });
+    };
 
-    observer.observe(statsBannerRef.current);
-    return () => observer.disconnect();
+    let observer;
+    if (typeof IntersectionObserver !== "undefined" && statsBannerRef.current) {
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            setStatsVisible(true);
+          } else {
+            setStatsVisible(false);
+          }
+        },
+        { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+      );
+      observer.observe(statsBannerRef.current);
+    }
+
+    window.addEventListener("scroll", handleScrollCheck, { passive: true });
+    // Initial check in case user loaded page already scrolled to this section
+    handleScrollCheck();
+
+    return () => {
+      if (observer) observer.disconnect();
+      window.removeEventListener("scroll", handleScrollCheck);
+    };
   }, []);
 
   // Testimonials Interactive Auto-Marquee Controller State
@@ -802,31 +837,47 @@ export default function HomeLandingClient() {
       <section ref={statsBannerRef} className={styles.statsBanner}>
         <div className={styles.container}>
           <div className={styles.statsGrid}>
-            <div className={styles.statBox}>
+            <div
+              className={styles.statBox}
+              onClick={() => setStatsReplayKey((k) => k + 1)}
+              title="Click to replay count-up"
+            >
               <span className={styles.statNumber}>
                 <CountUpNumber
                   target={150}
                   startFrom={0}
                   suffix="+"
                   isVisible={statsVisible}
-                  duration={1800}
+                  duration={1600}
+                  replayKey={statsReplayKey}
                 />
               </span>
               <span className={styles.statLabel}>Campuses & Academies Onboarded</span>
             </div>
-            <div className={styles.statBox}>
+
+            <div
+              className={styles.statBox}
+              onClick={() => setStatsReplayKey((k) => k + 1)}
+              title="Click to replay count-up"
+            >
               <span className={styles.statNumber}>
                 <CountUpNumber
                   target={500}
                   startFrom={0}
                   suffix="K+"
                   isVisible={statsVisible}
-                  duration={2000}
+                  duration={1800}
+                  replayKey={statsReplayKey}
                 />
               </span>
               <span className={styles.statLabel}>Automated Parent SMS Delivered</span>
             </div>
-            <div className={styles.statBox}>
+
+            <div
+              className={styles.statBox}
+              onClick={() => setStatsReplayKey((k) => k + 1)}
+              title="Click to replay count-up"
+            >
               <span className={styles.statNumber}>
                 <CountUpNumber
                   target={99.99}
@@ -834,12 +885,18 @@ export default function HomeLandingClient() {
                   decimals={2}
                   suffix="%"
                   isVisible={statsVisible}
-                  duration={2200}
+                  duration={2000}
+                  replayKey={statsReplayKey}
                 />
               </span>
               <span className={styles.statLabel}>Carrier Gateway Uptime SLA</span>
             </div>
-            <div className={styles.statBox}>
+
+            <div
+              className={styles.statBox}
+              onClick={() => setStatsReplayKey((k) => k + 1)}
+              title="Click to replay count-up"
+            >
               <span className={styles.statNumber}>
                 <CountUpNumber
                   target={1.2}
@@ -848,7 +905,8 @@ export default function HomeLandingClient() {
                   prefix="< "
                   suffix="s"
                   isVisible={statsVisible}
-                  duration={1600}
+                  duration={1400}
+                  replayKey={statsReplayKey}
                 />
               </span>
               <span className={styles.statLabel}>Average Real-Time Dispatch Latency</span>
