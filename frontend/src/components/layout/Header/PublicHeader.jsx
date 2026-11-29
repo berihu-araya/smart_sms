@@ -74,12 +74,12 @@ export default function PublicHeader() {
             className={`${styles.navLink} ${isActive("/features") ? styles.activeLink : ""}`}
             onClick={() => setMobileMenuOpen(false)}
           >
-            Features & Modules
+            Features
           </Link>
 
           <div className={styles.dropdown}>
-            <button type="button" className={styles.dropbtn} aria-label="Solutions and Portals Menu">
-              Solutions & Portals <HiChevronDown className={styles.chevronIcon} />
+            <button type="button" className={styles.dropbtn} aria-label="Solutions Menu">
+              Solutions <HiChevronDown className={styles.chevronIcon} />
             </button>
             <div className={styles.dropdownContent}>
               <Link
@@ -145,7 +145,7 @@ export default function PublicHeader() {
             className={`${styles.navLink} ${isActive("/about") ? styles.activeLink : ""}`}
             onClick={() => setMobileMenuOpen(false)}
           >
-            About Us
+            About
           </Link>
 
           <Link
@@ -153,7 +153,7 @@ export default function PublicHeader() {
             className={`${styles.navLink} ${isActive("/contact") ? styles.activeLink : ""}`}
             onClick={() => setMobileMenuOpen(false)}
           >
-            Contact & Demo
+            Contact
           </Link>
 
           {/* Mobile Action Buttons */}
@@ -208,11 +208,11 @@ export default function PublicHeader() {
 
           <Link href="/contact" className={styles.demoBtn}>
             <HiSparkles className={styles.demoIcon} />
-            <span>Book Demo</span>
+            <span>Demo</span>
           </Link>
 
           <Link href="/login" className={styles.loginBtn}>
-            <span>Portal Sign In</span>
+            <span>Sign In</span>
             <HiArrowRight className={styles.loginArrow} />
           </Link>
 
