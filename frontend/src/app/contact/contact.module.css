@@ -514,107 +514,180 @@
 
 :global([data-theme="light"]) .contactHero {
   background: radial-gradient(circle at 50% 10%, rgba(37, 99, 235, 0.08) 0%, transparent 60%), #ffffff;
-  border-bottom-color: #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 :global([data-theme="light"]) .heroTitle {
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .heroDesc {
+:global([data-theme="light"]) .heroSubtitle {
   color: #475569;
 }
 
-:global([data-theme="light"]) .contactBodySection {
+:global([data-theme="light"]) .goldText {
+  color: #b45309;
+  text-shadow: none;
+}
+
+:global([data-theme="light"]) .mainContactSection {
   background: #f8fafc;
 }
 
-:global([data-theme="light"]) .infoCard,
 :global([data-theme="light"]) .formCard {
   background: #ffffff;
-  border-color: #e2e8f0;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.05);
 }
 
-:global([data-theme="light"]) .infoTitle,
 :global([data-theme="light"]) .formTitle {
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .infoDesc,
-:global([data-theme="light"]) .formDesc {
+:global([data-theme="light"]) .formSubtitle {
   color: #475569;
 }
 
-:global([data-theme="light"]) .contactMethodItem {
-  background: #f8fafc;
-  border-color: #e2e8f0;
-}
-
-:global([data-theme="light"]) .contactMethodItem:hover {
-  background: #f1f5f9;
-  border-color: #cbd5e1;
-}
-
-:global([data-theme="light"]) .methodTitle {
-  color: #0f172a;
-}
-
-:global([data-theme="light"]) .methodValue {
-  color: #2563eb;
-}
-
-:global([data-theme="light"]) .methodSub {
-  color: #64748b;
-}
-
-:global([data-theme="light"]) .formLabel {
+:global([data-theme="light"]) .inputLabel {
   color: #334155;
+  font-weight: 600;
 }
 
-:global([data-theme="light"]) .formInput,
-:global([data-theme="light"]) .formSelect,
-:global([data-theme="light"]) .formTextarea {
-  background: #f8fafc;
-  border-color: #cbd5e1;
+:global([data-theme="light"]) .textInput,
+:global([data-theme="light"]) .selectInput,
+:global([data-theme="light"]) .textArea {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .formInput:focus,
-:global([data-theme="light"]) .formSelect:focus,
-:global([data-theme="light"]) .formTextarea:focus {
+:global([data-theme="light"]) .textInput:focus,
+:global([data-theme="light"]) .selectInput:focus,
+:global([data-theme="light"]) .textArea:focus {
   background: #ffffff;
   border-color: #2563eb;
+  color: #0f172a;
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-:global([data-theme="light"]) .formInput::placeholder,
-:global([data-theme="light"]) .formTextarea::placeholder {
+:global([data-theme="light"]) .textInput::placeholder,
+:global([data-theme="light"]) .textArea::placeholder {
   color: #94a3b8;
 }
 
-:global([data-theme="light"]) .faqTeaserSection {
+:global([data-theme="light"]) .selectInput option {
   background: #ffffff;
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .privacyReassurance {
+  color: #64748b;
+}
+
+:global([data-theme="light"]) .successCard {
+  background: #ecfdf5;
+  border: 1.5px solid #a7f3d0;
+}
+
+:global([data-theme="light"]) .successTitle {
+  color: #065f46;
+}
+
+:global([data-theme="light"]) .successText {
+  color: #1e3a5f;
+}
+
+:global([data-theme="light"]) .successText strong {
+  color: #047857;
+}
+
+:global([data-theme="light"]) .resetBtn {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  color: #1e293b;
+}
+
+:global([data-theme="light"]) .resetBtn:hover {
+  background: #f1f5f9;
+}
+
+:global([data-theme="light"]) .infoCard {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.05);
+}
+
+:global([data-theme="light"]) .infoTitle {
+  color: #0f172a;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .infoDetails strong {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .infoDetails span,
+:global([data-theme="light"]) .infoDetails a {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .infoDetails a:hover {
+  color: #2563eb;
+}
+
+:global([data-theme="light"]) .hoursBadge {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+}
+
+:global([data-theme="light"]) .hoursBadge strong {
+  color: #b45309;
+}
+
+:global([data-theme="light"]) .portalDirectCard {
+  background: #ffffff;
+  border: 1.5px solid #bfdbfe;
+  box-shadow: 0 4px 20px rgba(37, 99, 235, 0.08);
+}
+
+:global([data-theme="light"]) .portalTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .portalDesc {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .faqSectionWrap {
   border-top: 1px solid #e2e8f0;
 }
 
-:global([data-theme="light"]) .teaserTitle {
+:global([data-theme="light"]) .faqTitle {
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .teaserDesc {
-  color: #475569;
+:global([data-theme="light"]) .faqCard {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
 }
 
-:global([data-theme="light"]) .faqTeaserCard {
+:global([data-theme="light"]) .faqCard:hover {
   background: #f8fafc;
-  border-color: #e2e8f0;
+  border-color: #cbd5e1;
 }
 
-:global([data-theme="light"]) .faqTeaserQuestion {
+:global([data-theme="light"]) .faqCard.faqOpen {
+  background: #eff6ff !important;
+  border-color: #93c5fd !important;
+}
+
+:global([data-theme="light"]) .faqQuestion {
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .faqTeaserAnswer {
-  color: #475569;
+:global([data-theme="light"]) .faqAnswer {
+  border-top: 1px solid #e2e8f0;
+  color: #334155;
 }

@@ -533,79 +533,155 @@
 
 :global([data-theme="light"]) .aboutHero {
   background: radial-gradient(circle at 50% 10%, rgba(37, 99, 235, 0.08) 0%, transparent 60%), #ffffff;
-  border-bottom-color: #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 :global([data-theme="light"]) .heroTitle {
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .heroDesc {
+:global([data-theme="light"]) .heroSubtitle {
   color: #475569;
 }
 
-:global([data-theme="light"]) .missionSection,
-:global([data-theme="light"]) .archSection {
+:global([data-theme="light"]) .goldText {
+  color: #b45309;
+  text-shadow: none;
+}
+
+:global([data-theme="light"]) .missionSection {
   background: #f8fafc;
-  border-bottom-color: #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
 }
 
-:global([data-theme="light"]) .valuesSection,
-:global([data-theme="light"]) .timelineSection {
+:global([data-theme="light"]) .missionCard {
   background: #ffffff;
-  border-bottom-color: #e2e8f0;
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
 }
 
-:global([data-theme="light"]) .missionCard,
-:global([data-theme="light"]) .valueCard,
-:global([data-theme="light"]) .timelineCard,
-:global([data-theme="light"]) .archCard {
-  background: #ffffff;
-  border-color: #e2e8f0;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
-}
-
-:global([data-theme="light"]) .missionCard:hover,
-:global([data-theme="light"]) .valueCard:hover,
-:global([data-theme="light"]) .timelineCard:hover,
-:global([data-theme="light"]) .archCard:hover {
+:global([data-theme="light"]) .missionCard:hover {
   background: #f8fafc;
   border-color: #cbd5e1;
 }
 
-:global([data-theme="light"]) .cardTitle,
-:global([data-theme="light"]) .valueTitle,
-:global([data-theme="light"]) .timelineTitle,
-:global([data-theme="light"]) .archTitle,
+:global([data-theme="light"]) .cardTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .cardText {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .valuesSection {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
 :global([data-theme="light"]) .sectionTitle {
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .cardDesc,
-:global([data-theme="light"]) .valueDesc,
-:global([data-theme="light"]) .timelineDesc,
-:global([data-theme="light"]) .archDesc,
-:global([data-theme="light"]) .sectionSubtitle {
+:global([data-theme="light"]) .sectionDesc {
   color: #475569;
 }
 
-:global([data-theme="light"]) .ctaSection {
-  background: #f1f5f9;
-  border-bottom-color: #e2e8f0;
+:global([data-theme="light"]) .valueCard {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
 }
 
-:global([data-theme="light"]) .ctaCard {
-  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
-  border-color: #e2e8f0;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+:global([data-theme="light"]) .valueCard:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
 }
 
-:global([data-theme="light"]) .ctaTitle {
+:global([data-theme="light"]) .valueIcon {
+  color: #2563eb;
+}
+
+:global([data-theme="light"]) .valueTitle {
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .ctaDesc {
+:global([data-theme="light"]) .valueDesc {
   color: #475569;
+}
+
+:global([data-theme="light"]) .milestonesSection {
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .timelineCard {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+:global([data-theme="light"]) .timelineCard:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+:global([data-theme="light"]) .timelineYear {
+  color: #b45309;
+}
+
+:global([data-theme="light"]) .timelineBadge {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+:global([data-theme="light"]) .timelineTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .timelineDesc {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .architectureSection {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .archFeatureList li {
+  color: #334155;
+}
+
+:global([data-theme="light"]) .archFeatureList li strong {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .archCheck {
+  color: #059669;
+}
+
+:global([data-theme="light"]) .archTerminalCard {
+  background: #020617;
+  border: 1.5px solid #334155;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+}
+
+:global([data-theme="light"]) .aboutCtaSection {
+  background: #f8fafc;
+}
+
+:global([data-theme="light"]) .ctaCard {
+  background: linear-gradient(135deg, #1e3a8a, #0f2747);
+  border: 1px solid #3b82f6;
+  box-shadow: 0 20px 40px rgba(30, 58, 138, 0.2);
+}
+
+:global([data-theme="light"]) .ctaTitle {
+  color: #ffffff;
+}
+
+:global([data-theme="light"]) .ctaDesc {
+  color: #e2e8f0;
 }
 
 :global([data-theme="light"]) .ctaSecondary {

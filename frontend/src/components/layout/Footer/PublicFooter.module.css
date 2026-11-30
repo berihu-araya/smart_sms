@@ -420,12 +420,16 @@
   border-bottom: 1px solid #e2e8f0;
 }
 
+:global([data-theme="light"]) .statusLeft {
+  color: #334155;
+}
+
 :global([data-theme="light"]) .statusText {
   color: #475569;
 }
 
 :global([data-theme="light"]) .statusText strong {
-  color: #0f172a;
+  color: #047857;
 }
 
 :global([data-theme="light"]) .securityTag {
@@ -434,8 +438,12 @@
   color: #334155;
 }
 
-:global([data-theme="light"]) .brandTagline {
+:global([data-theme="light"]) .brandDesc {
   color: #475569;
+}
+
+:global([data-theme="light"]) .subscribeLabel {
+  color: #334155;
 }
 
 :global([data-theme="light"]) .subscribeForm {
@@ -455,16 +463,36 @@
   color: #0f172a;
 }
 
+:global([data-theme="light"]) .linkList li a,
 :global([data-theme="light"]) .navLinks a {
-  color: #64748b;
+  color: #475569;
 }
 
+:global([data-theme="light"]) .linkList li a:hover,
 :global([data-theme="light"]) .navLinks a:hover {
-  color: #2563eb;
+  color: #b45309;
 }
 
 :global([data-theme="light"]) .contactItem {
   color: #475569;
+}
+
+:global([data-theme="light"]) .contactItem a {
+  color: #475569;
+}
+
+:global([data-theme="light"]) .contactItem a:hover {
+  color: #2563eb;
+}
+
+:global([data-theme="light"]) .workingHours {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+}
+
+:global([data-theme="light"]) .workingHours strong {
+  color: #b45309;
 }
 
 :global([data-theme="light"]) .bottomBar {

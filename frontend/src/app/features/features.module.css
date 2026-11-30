@@ -605,110 +605,225 @@
 
 :global([data-theme="light"]) .featuresHero {
   background: radial-gradient(circle at 50% 10%, rgba(37, 99, 235, 0.08) 0%, transparent 60%), #ffffff;
-  border-bottom-color: #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 :global([data-theme="light"]) .heroTitle {
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .heroDesc {
+:global([data-theme="light"]) .heroSubtitle {
   color: #475569;
+}
+
+:global([data-theme="light"]) .goldText {
+  color: #b45309;
+  text-shadow: none;
 }
 
 :global([data-theme="light"]) .filterTabs {
   background: #f1f5f9;
-  border-color: #e2e8f0;
+  border: 1.5px solid #e2e8f0;
 }
 
 :global([data-theme="light"]) .filterBtn {
   color: #475569;
 }
 
+:global([data-theme="light"]) .filterBtn:hover {
+  color: #0f172a;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+:global([data-theme="light"]) .filterActive,
 :global([data-theme="light"]) .activeFilter {
-  background: #2563eb;
-  color: #ffffff;
+  background: #2563eb !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+:global([data-theme="light"]) .modulesContainer {
+  background: #f8fafc;
 }
 
 :global([data-theme="light"]) .featureModuleBlock {
-  background: #f8fafc;
-  border-color: #e2e8f0;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
 }
 
-:global([data-theme="light"]) .moduleTitle {
+:global([data-theme="light"]) .moduleCategoryBadge {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .moduleHeading {
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .moduleLead {
+:global([data-theme="light"]) .moduleDescription {
   color: #475569;
 }
 
-:global([data-theme="light"]) .detailCard {
-  background: #ffffff;
-  border-color: #e2e8f0;
+:global([data-theme="light"]) .capabilitiesList li {
+  color: #334155;
 }
 
-:global([data-theme="light"]) .detailTitle {
+:global([data-theme="light"]) .checkIcon {
+  color: #059669;
+}
+
+:global([data-theme="light"]) .specsDrawerWrapper {
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+:global([data-theme="light"]) .specsToggleBtn {
+  color: #334155;
+}
+
+:global([data-theme="light"]) .specsToggleBtn:hover {
+  background: #f1f5f9;
   color: #0f172a;
 }
 
-:global([data-theme="light"]) .detailDesc {
+:global([data-theme="light"]) .specsBtnLabel {
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+:global([data-theme="light"]) .specsDrawerContent {
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .specLabel {
+  color: #64748b;
+  font-weight: 700;
+}
+
+:global([data-theme="light"]) .specPill {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  font-weight: 600;
+}
+
+:global([data-theme="light"]) .specPillGold {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+  font-weight: 600;
+}
+
+:global([data-theme="light"]) .specTriggersList {
   color: #475569;
 }
 
-:global([data-theme="light"]) .previewCard {
+:global([data-theme="light"]) .moduleVisualCol {
   background: #ffffff;
-  border-color: #e2e8f0;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
 }
 
-:global([data-theme="light"]) .previewCardHeader {
+:global([data-theme="light"]) .cardHeader {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .cardTitle {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .cardBadge {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+:global([data-theme="light"]) .mockRow {
   background: #f8fafc;
-  border-bottom-color: #e2e8f0;
+  border: 1px solid #e2e8f0;
 }
 
-:global([data-theme="light"]) .matrixSection {
+:global([data-theme="light"]) .mockLabel {
+  color: #64748b;
+}
+
+:global([data-theme="light"]) .mockValue {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .mockSuccess {
+  color: #047857;
+  font-weight: 700;
+}
+
+:global([data-theme="light"]) .mockGold {
+  color: #b45309;
+  font-weight: 700;
+}
+
+:global([data-theme="light"]) .comparisonSection {
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .tableWrapper {
   background: #ffffff;
-  border-bottom-color: #e2e8f0;
-}
-
-:global([data-theme="light"]) .compTable {
-  border-color: #e2e8f0;
+  border: 1.5px solid #e2e8f0;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.05);
 }
 
 :global([data-theme="light"]) .compTable th {
   background: #f1f5f9;
   color: #0f172a;
-  border-color: #e2e8f0;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+:global([data-theme="light"]) .thGold {
+  color: #92400e !important;
+  background: #fef3c7 !important;
+  border-bottom: 1px solid #fde68a !important;
 }
 
 :global([data-theme="light"]) .compTable td {
-  border-color: #e2e8f0;
   color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+:global([data-theme="light"]) .compTable td strong {
+  color: #0f172a;
+}
+
+:global([data-theme="light"]) .crossText {
+  color: #dc2626;
+}
+
+:global([data-theme="light"]) .checkText {
+  color: #047857;
 }
 
 :global([data-theme="light"]) .compTable tr:hover td {
   background: #f8fafc;
 }
 
-:global([data-theme="light"]) .ctaSection {
-  background: #f8fafc;
-  border-bottom-color: #e2e8f0;
+:global([data-theme="light"]) .featuresCta {
+  background: #ffffff;
 }
 
 :global([data-theme="light"]) .ctaCard {
-  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
-  border-color: #e2e8f0;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+  background: linear-gradient(135deg, #1e3a8a, #0f2747);
+  border: 1px solid #3b82f6;
+  box-shadow: 0 20px 40px rgba(30, 58, 138, 0.2);
 }
 
 :global([data-theme="light"]) .ctaTitle {
-  color: #0f172a;
+  color: #ffffff;
 }
 
 :global([data-theme="light"]) .ctaDesc {
-  color: #475569;
+  color: #e2e8f0;
 }
 
 :global([data-theme="light"]) .ctaSecondary {

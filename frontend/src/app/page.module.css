@@ -2769,6 +2769,20 @@
   color: #1e40af;
 }
 
+:global([data-theme="light"]) .kpiBadgeSuccess {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #047857;
+  font-weight: 700;
+}
+
+:global([data-theme="light"]) .kpiBadgeGold {
+  background: #fef3c7;
+  border-color: #fde68a;
+  color: #92400e;
+  font-weight: 700;
+}
+
 :global([data-theme="light"]) .mockActivityFeed,
 :global([data-theme="light"]) .mockFeedCard {
   background: #f8fafc;
@@ -2834,6 +2848,10 @@
   border-bottom: 1px solid #e2e8f0;
 }
 
+:global([data-theme="light"]) .floatingPhoneNotch {
+  background: #cbd5e1;
+}
+
 :global([data-theme="light"]) .floatingPhoneBar {
   color: #0f172a;
 }
@@ -2848,11 +2866,15 @@
 }
 
 :global([data-theme="light"]) .floatingSenderInfo span {
-  color: #64748b;
+  color: #059669;
+  font-weight: 600;
 }
 
 :global([data-theme="light"]) .floatingMessageText {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
   color: #1e293b;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
 }
 
 :global([data-theme="light"]) .floatingDeliveryBadge {
@@ -2959,10 +2981,22 @@
   border-color: #cbd5e1;
 }
 
+:global([data-theme="light"]) .scenarioIconWrap {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1d4ed8;
+}
+
 :global([data-theme="light"]) .scenarioActive {
   background: #ffffff !important;
   border-color: #2563eb !important;
   box-shadow: 0 4px 14px rgba(37, 99, 235, 0.15) !important;
+}
+
+:global([data-theme="light"]) .scenarioActive .scenarioIconWrap {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
 }
 
 :global([data-theme="light"]) .scenarioCategory {
@@ -2992,11 +3026,27 @@
   color: #334155;
 }
 
+:global([data-theme="light"]) .carrierStatusNotice strong {
+  color: #0f172a;
+}
+
 :global([data-theme="light"]) .phoneDevice,
 :global([data-theme="light"]) .phoneFrame {
   background: #ffffff;
   border: 3px solid #cbd5e1;
   box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+}
+
+:global([data-theme="light"]) .phoneNotch {
+  background: #f8fafc;
+}
+
+:global([data-theme="light"]) .phoneSpeaker {
+  background: #cbd5e1;
+}
+
+:global([data-theme="light"]) .phoneCamera {
+  background: #94a3b8;
 }
 
 :global([data-theme="light"]) .phoneScreen {
@@ -3024,22 +3074,29 @@
 }
 
 :global([data-theme="light"]) .senderSubtitle {
-  color: #64748b;
+  color: #059669;
+  font-weight: 600;
+}
+
+:global([data-theme="light"]) .phoneChatArea {
+  background: #f8fafc;
 }
 
 :global([data-theme="light"]) .chatTimestamp {
-  color: #94a3b8;
+  color: #64748b;
+  background: #e2e8f0;
 }
 
 :global([data-theme="light"]) .chatBubble,
 :global([data-theme="light"]) .smsBubble {
-  background: #f1f5f9;
-  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
   color: #0f172a;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
 }
 
 :global([data-theme="light"]) .bubbleTag {
-  color: #2563eb;
+  color: #b45309;
 }
 
 :global([data-theme="light"]) .bubbleText {
@@ -3048,6 +3105,10 @@
 
 :global([data-theme="light"]) .bubbleMeta {
   color: #64748b;
+}
+
+:global([data-theme="light"]) .phoneHomeBar {
+  background: #cbd5e1;
 }
 
 :global([data-theme="light"]) .simulationPill,
@@ -3195,6 +3256,42 @@
   color: #0f172a;
 }
 
+:global([data-theme="light"]) .modIcon_blue {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-color: #bfdbfe;
+}
+
+:global([data-theme="light"]) .modIcon_purple {
+  background: #faf5ff;
+  color: #7e22ce;
+  border-color: #e9d5ff;
+}
+
+:global([data-theme="light"]) .modIcon_gold {
+  background: #fffbeb;
+  color: #b45309;
+  border-color: #fde68a;
+}
+
+:global([data-theme="light"]) .modIcon_emerald {
+  background: #ecfdf5;
+  color: #047857;
+  border-color: #a7f3d0;
+}
+
+:global([data-theme="light"]) .modIcon_cyan {
+  background: #ecfeff;
+  color: #0e7490;
+  border-color: #a5f3fc;
+}
+
+:global([data-theme="light"]) .modIcon_rose {
+  background: #fff1f2;
+  color: #be123c;
+  border-color: #fecdd3;
+}
+
 :global([data-theme="light"]) .moduleDesc,
 :global([data-theme="light"]) .featureDesc {
   color: #475569;
@@ -3317,6 +3414,12 @@
 :global([data-theme="light"]) .securityCard:hover {
   border-color: #cbd5e1;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+}
+
+:global([data-theme="light"]) .securityIconWrap {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1d4ed8;
 }
 
 :global([data-theme="light"]) .securityTitle {
